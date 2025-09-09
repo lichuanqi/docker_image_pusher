@@ -29,6 +29,8 @@ homeassistant/home-assistant:2025.9
 # 开发
 # ubuntu:22.04
 # node:20.19.4-bookworm
+mysql:8.4.6
+mysql:8.4.6-arm64v8
 # caddy:2.9.1
 # nginx:1.27
 # python:3.11-slim-bookworm
