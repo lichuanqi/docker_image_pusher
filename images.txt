@@ -9,7 +9,7 @@
 # matomo:5.3.1
 
 # 智能家居
-homeassistant/home-assistant:2025.9
+# homeassistant/home-assistant:2025.9
 # ghcr.io/blakeblackshear/frigate:stable
 # mpromonet/v4l2onvif:latest
 # ghcr.io/imagegenius/immich:latest
@@ -29,8 +29,8 @@ homeassistant/home-assistant:2025.9
 # 开发
 # ubuntu:22.04
 # node:20.19.4-bookworm
-mysql:8.4.6
-mysql:8.4.6-arm64v8
+# mysql:8.4.6
+# mysql:8.4.6-arm64v8
 # caddy:2.9.1
 # nginx:1.27
 # python:3.11-slim-bookworm
@@ -40,6 +40,8 @@ mysql:8.4.6-arm64v8
 # justusbunsi/gitea-sonarqube-bot:v0.4.0
 # renovate/renovate:41.87.4-full
 # mc1arke/sonarqube-with-community-branch-plugin:25.6.0.109173-community
+rustfs/rustfs:1.0.7
+heartexlabs/label-studio:1.23.2
 
 # 大模型
 # xprobe/xinference:v1.9.0
